@@ -1,0 +1,16 @@
+{
+  "name": "Samyuktha — CSIR-IICT Hyderabad Annual Fest",
+  "short_name": "Samyuktha IICT",
+  "description": "One-day annual scientific and cultural fest at CSIR–Indian Institute of Chemical Technology, Tarnaka, Hyderabad.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EEF9E8",
+  "theme_color": "#157D1E",
+  "icons": [
+    {
+      "src": "assets/icons/samyuktha-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samyuktha.csiriict-students.org/sitemap.xml
